@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="so">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dukaan Qaxwo</title>
+    <link rel="stylesheet" href="menu.css" />
+  </head>
+
+  <body>
+    <header>
+      <div class="logo">
+        <img src="White_Coffee_Instant_Coffee_Cafe_PNG-removebg-preview.png" />
+      </div>
+
+      <ul>
+        <li><a href="index.html">Bogga Hore</a></li>
+        <li><a href="menu.html">Liiska</a></li>
+        <li><a href="contact.html">Nala Soo Xiriir</a></li>
+      </ul>
+
+      <button class="btn">Dalbo Hadda</button>
+    </header>
+    <h1 class="title">Xulashooyin Gaar ah</h1>
+    <p class="description">
+      Ku raaxayso cabitaanno iyo cuntooyin tayo sare leh oo si xirfad leh loo
+      diyaariyey.
+    </p>
+
+    <h3 class="subtitle">Cabbitaannada Kulul</h3>
+    <div class="boxes">
+      <div class="box">
+        <img />
+        <div class="price">
+          <h4>Shukulaato Kulul</h4>
+          <p>$3.50</p>
+        </div>
+        <p>Kookaha iyo caano kulul oo macaan.</p>
+        <button>Ku dar Gaari</button>
+      </div>
+
+      <div class="box">
+        <img />
+        <div class="price">
+          <h4>Espresso</h4>
+          <p>$2.50</p>
+        </div>
+        <p>Qaxwo xoog leh oo yar.</p>
+        <button>Ku dar Gaari</button>
+      </div>
+
+      <div class="box">
+        <img />
+        <div class="price">
+          <h4>Cappuccino</h4>
+          <p>$3.00</p>
+        </div>
+        <p>Qaxwo leh caano iyo foam.</p>
+        <button>Ku dar Gaari</button>
+      </div>
+
+      <div class="box">
+        <img />
+        <div class="price">
+          <h4>Latte</h4>
+          <p>$3.20</p>
+        </div>
+        <p>Qaxwo jilicsan oo caano badan leh.</p>
+        <button>Ku dar Gaari</button>
+      </div>
+
+      <div class="box">
+        <img />
+        <div class="price">
+          <h4>Shaah</h4>
+          <p>$1.50</p>
+        </div>
+        <p>Shaah kulul oo nasasho leh.</p>
+        <button>Ku dar Gaari</button>
+      </div>
+
+      <div class="box">
+        <img />
+        <div class="price">
+          <h4>Mocha</h4>
+          <p>$3.80</p>
+        </div>
+        <p>Qaxwo iyo shukulaato isku jira.</p>
+        <button>Ku dar Gaari</button>
+      </div>
+    </div>
+
+    <h3 class="subtitle">Cabbitaannada Qabow</h3>
+    <div class="boxes">
+      <div class="box">
+        <img />
+        <div class="price">
+          <h4>Ice Coffee</h4>
+          <p>$3.00</p>
+        </div>
+        <p>Qaxwo qabow leh baraf.</p>
+        <button>Ku dar Gaari</button>
+      </div>
+
+      <div class="box">
+        <img />
+        <div class="price">
+          <h4>Milkshake</h4>
+          <p>$4.00</p>
+        </div>
+        <p>Caano macaan oo la ruxay.</p>
+        <button>Ku dar Gaari</button>
+      </div>
+
+      <div class="box">
+        <img />
+        <div class="price">
+          <h4>Juus Liin</h4>
+          <p>$2.00</p>
+        </div>
+        <p>Liin cusub oo dabiici ah.</p>
+        <button>Ku dar Gaari</button>
+      </div>
+
+      <div class="box">
+        <img />
+        <div class="price">
+          <h4>Juus Cambe</h4>
+          <p>$2.50</p>
+        </div>
+        <p>Cambe macaan oo la miiray.</p>
+        <button>Ku dar Gaari</button>
+      </div>
+
+      <div class="box">
+        <img />
+        <div class="price">
+          <h4>Smoothie</h4>
+          <p>$3.50</p>
+        </div>
+        <p>Fruits isku dhafan.</p>
+        <button>Ku dar Gaari</button>
+      </div>
+
+      <div class="box">
+        <img />
+        <div class="price">
+          <h4>Ice Tea</h4>
+          <p>$2.20</p>
+        </div>
+        <p>Shaah qabow oo macaan.</p>
+        <button>Ku dar Gaari</button>
+      </div>
+    </div>
+
+    <h3 class="subtitle">Cuntooyinka Fudud</h3>
+    <div class="boxes">
+      <div class="box">
+        <img />
+        <div class="price">
+          <h4>Buskud</h4>
+          <p>$1.50</p>
+        </div>
+        <p>Buskud cusub oo macaan.</p>
+        <button>Ku dar Gaari</button>
+      </div>
+
+      <div class="box">
+        <img />
+        <div class="price">
+          <h4>Keeg</h4>
+          <p>$3.00</p>
+        </div>
+        <p>Keeg jilicsan oo dhadhan fiican leh.</p>
+        <button>Ku dar Gaari</button>
+      </div>
+
+      <div class="box">
+        <img />
+        <div class="price">
+          <h4>Donut</h4>
+          <p>$2.00</p>
+        </div>
+        <p>Donut sonkor leh.</p>
+        <button>Ku dar Gaari</button>
+      </div>
+
+      <div class="box">
+        <img />
+        <div class="price">
+          <h4>Sandwich</h4>
+          <p>$2.50</p>
+        </div>
+        <p>Sandwich cusub oo fudud.</p>
+        <button>Ku dar Gaari</button>
+      </div>
+
+      <div class="box">
+        <img />
+        <div class="price">
+          <h4>Croissant</h4>
+          <p>$2.80</p>
+        </div>
+        <p>Rooti Faransiis ah oo jilicsan.</p>
+        <button>Ku dar Gaari</button>
+      </div>
+
+      <div class="box">
+        <img />
+        <div class="price">
+          <h4>Muffin</h4>
+          <p>$2.20</p>
+        </div>
+        <p>Muffin macaan oo yar.</p>
+        <button>Ku dar Gaari</button>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-box">
+          <h2>Dukaan Qaxwo</h2>
+          <p>
+            Waxaan bixinaa qaxwada ugu fiican oo jacayl iyo dadaal lagu
+            sameeyay. Ku raaxayso waqtigaaga nala jooga.
+          </p>
+        </div>
+
+        <div class="footer-box">
+          <h3>Xiriir Degdeg ah</h3>
+          <ul>
+            <li><a href="index.html">Bogga Hore</a></li>
+            <li><a href="menu.html">Liiska</a></li>
+            <li><a href="contact.html">Nala Soo Xiriir</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-box">
+          <h3>Xiriir</h3>
+          <p>Email: Abdisalaam@coffeeshop.com</p>
+          <p>Telefoon: +252 61 4991333</p>
+          <p>Goobta: Muqdisho, Soomaaliya</p>
+        </div>
+
+        <div class="footer-box">
+          <h3>Nala Soco</h3>
+          <div class="social">
+            <a href="https://www.facebook.com" target="_blank">Facebook</a>
+            <a href="https://www.instagram.com" target="_blank">Instagram</a>
+            <a href="https://www.twitter.com" target="_blank">Twitter</a>
+          </div>
+        </div>
+      </div>
+      <hr />
+      <div class="footer-bottom">
+        <p>© 2026 Dukaan Qaxwo | Xuquuqda oo dhan way xifdisan yihiin</p>
+      </div>
+    </footer>
+  </body>
+</html>

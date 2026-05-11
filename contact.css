@@ -1,0 +1,393 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 40px;
+    background: #8e431a;
+    border-radius: 10px;
+    margin: 20px 30px;
+    animation: slideDown 0.8s ease ;
+}
+
+.bar {
+    display: none;
+}
+
+.logo img{
+    width: 70px;
+}
+
+header ul{
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+header ul li a{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    display: inline-block;
+    transition: 0.3s;
+    transition: transform 0.3s ease;
+}
+
+header ul li a:hover{
+    color: #ffd6b0;
+    transform: translateY(-3px);
+}
+
+.btn{
+    background: white;
+    color: #8e431a;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    display: inline-block;
+   
+}
+
+.btn:hover{
+    background: #ffd6b0;
+    transform: scale(1.1);
+}
+
+h1{
+    text-align: center;
+    margin: 40px 0;
+    color: #8e431a;
+    font-size: 40px;
+    animation: slideUp 0.8s ease forwards;
+    opacity: 0;
+}
+
+.contact{
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 50px;
+    border-radius: 15px;
+    margin-bottom: 60px;
+}
+
+.left{
+    flex: 1;
+    animation: slideRight 0.9s ease ;
+}
+
+.left h2{
+    color: #8e431a;
+    margin-bottom: 20px;
+    font-size: 32px;
+}
+
+.left p{
+    margin-bottom: 25px;
+    line-height: 1.7;
+    color: #555;
+}
+
+.info{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.info div{
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 15px;
+
+}
+
+
+
+.loc, .phone, .email, .time i{
+    color: #8e431a;
+    margin-right: 10px;
+}
+
+.sub{
+    margin-bottom: 20px;
+    color: #8e431a;
+}
+
+.social a{
+    display: inline-block;
+    margin-right: 15px;
+    margin-top: 10px;
+    text-decoration: none;
+    color: #8e431a;
+    font-weight: bold;
+    /* hover translate */
+    transition: transform 0.3s ease;
+}
+
+.social a:hover{
+    color: #c46b36;
+    transform: translateY(-3px);
+}
+
+.right{
+    flex: 1;
+    animation: slideLeft 0.9s ease ;
+}
+
+.right h2{
+    color: #8e431a;
+    margin-bottom: 20px;
+    font-size: 32px;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+form input,
+form textarea{
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    font-size: 15px;
+    transition: transform 0.3s ease;
+}
+
+
+
+form textarea{
+    height: 150px;
+    resize: none;
+}
+
+form button{
+    background: #8e431a;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+form button:hover{
+    background: #c46b36;
+    transform: scale(1.05);
+}
+
+.footer{
+    background-image: url("https://i.pinimg.com/1200x/50/8d/5a/508d5a829786744a846cd6a3f52c6456.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 50px 20px 20px;
+}
+
+.footer-container{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.footer-box{
+    flex: 1;
+    min-width: 200px;
+}
+
+.footer-box h2,
+.footer-box h3{
+    margin-bottom: 15px;
+}
+
+.footer-box p{
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.footer-box ul{
+    list-style: none;
+}
+
+.footer-box ul li{
+    margin-bottom: 10px;
+}
+
+.footer-box ul li a{
+    text-decoration: none;
+    color: white;
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+.footer-box ul li a:hover{
+    color: #ffd6b0;
+    transform: translateX(6px);
+}
+
+.footer .social a{
+    display: block;
+    margin-bottom: 8px;
+    color: white;
+    text-decoration: none;
+    transition: transform 0.3s ease;
+}
+
+.footer .social a:hover{
+    color: #ffd6b0;
+    transform: translateX(5px);
+}
+
+hr{
+    border: none;
+    height: 1px;
+    background: #777;
+    margin-top: 30px;
+}
+
+.footer-bottom{
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+}
+@keyframes slideDown {
+    from { transform: translateY(-40px); opacity: 0; }
+    to   { transform: translateY(0px);   opacity: 1; }
+}
+
+@keyframes slideUp {
+    from { transform: translateY(40px); opacity: 0; }
+    to   { transform: translateY(0px);  opacity: 1; }
+}
+
+@keyframes slideLeft {
+    from { transform: translateX(60px); opacity: 0; }
+    to   { transform: translateX(0px);  opacity: 1; }
+}
+
+@keyframes slideRight {
+    from { transform: translateX(-60px); opacity: 0; }
+    to   { transform: translateX(0px);   opacity: 1; }
+}
+
+
+
+@media (max-width: 760px){
+
+    header{
+        display: flex;
+        justify-content: space-around;
+        padding: 15px 20px;
+        text-align: center;
+    }
+
+    .logo img{
+        width: 60px;
+    }
+
+    .bar {
+        display: block;
+        font-size: 24px;
+        color: white;
+        cursor: pointer;
+    }
+
+    header ul{
+        display: none;
+    }
+
+    .btn{
+        width: 40%;
+    }
+
+    h1{
+        font-size: 28px;
+        margin: 25px 0;
+    }
+
+    .contact{
+        flex-direction: column;
+        width: 95%;
+        padding: 20px;
+        gap: 30px;
+    }
+
+    .left h2,
+    .right h2{
+        font-size: 26px;
+        text-align: center;
+    }
+
+    .left p{
+        text-align: center;
+        font-size: 15px;
+    }
+
+    .info{
+        grid-template-columns: 1fr;
+    }
+
+    .info div{
+        font-size: 14px;
+    }
+
+    .social{
+        text-align: center;
+    }
+
+    .social a{
+        margin-right: 10px;
+        font-size: 14px;
+    }
+
+    form input,
+    form textarea{
+        padding: 12px;
+        font-size: 14px;
+    }
+
+    form button{
+        width: 100%;
+        padding: 14px;
+    }
+
+    .footer{
+        padding: 40px 15px;
+        text-align: center;
+    }
+
+    .footer-container{
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .footer-box{
+        width: 100%;
+    }
+
+    .footer .social a{
+        display: inline-block;
+        margin: 5px 10px;
+    }
+
+    .footer-bottom{
+        font-size: 13px;
+    }
+}
